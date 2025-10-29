@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mini AI Training Demo</title>
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+</head>
+<body>
+
+<div class="container">
+  <h1>Mini AI Training Demo</h1>
+  <h2>Try it, train it, see it learn!</h2>
+
+  <p><strong>Instructions:</strong> Enter a question or task. If the AI doesn't know it, train it with the correct answer. Then ask again to see it respond correctly!</p>
+
+  <h3>Ask AI a Question:</h3>
+  <input type="text" id="taskInput" placeholder="Enter your task/question">
+  <button onclick="askAI()">Ask AI</button>
+
+  <h3>Train AI:</h3>
+  <input type="text" id="trainTask" placeholder="Task to train">
+  <input type="text" id="trainAnswer" placeholder="Correct answer">
+  <button onclick="trainAI()">Train AI</button>
+
+  <h3>AI Response:</h3>
+  <pre id="output">No tasks asked yet.</pre>
+
+  <h3>Leave Feedback:</h3>
+  <textarea id="feedback" placeholder="Leave feedback here"></textarea>
+  <button onclick="submitFeedback()">Submit Feedback</button>
+
+  <h3>AI Memory:</h3>
+  <div id="memory">No tasks learned yet.</div>
+</div>
+
+</body>
+</html>
